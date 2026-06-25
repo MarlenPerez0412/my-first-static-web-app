@@ -19,3 +19,22 @@ main > h1 {
   text-align: center;
   font-size: 3.5em;
 }
+
+.team {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.team h2 {
+  font-size: 1.8em;
+  margin-bottom: 16px;
+}
+
+.team ul {
+  display: inline-block;
+  margin: 0;
+  padding-left: 24px;
+  text-align: left;
+  font-size: 1.25em;
+  line-height: 1.8;
+}
